@@ -1,0 +1,17 @@
+{
+  "name": "sandhurst-tee-times",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal tee time assistant for MiClub: books at sheet opening and watches for cancellations.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "check": "node --disable-warning=ExperimentalWarning src/cli.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "playwright": "1.63.0"
+  }
+}
